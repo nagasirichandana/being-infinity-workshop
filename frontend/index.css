@@ -16,3 +16,19 @@
     padding: 4px;
     margin-bottom: 5px;
 }
+#navbar{
+    border-style:solid;
+    text-align:center;
+    background-color : burlywood; 
+    margin-bottom:2%;
+}
+#navbar a{
+    padding:10px;
+    text-decoration: none;
+    color:black;
+
+}
+body{
+    margin:0px;
+
+}
